@@ -1,0 +1,11 @@
+{
+  "name": "gymapp",
+  "version": "1.0.0",
+  "description": "GymApp - Gestión de socios",
+  "scripts": {
+    "api": "json-server --watch db.json --port 3000"
+  },
+  "dependencies": {
+    "json-server": "^1.0.0-beta.3"
+  }
+}
